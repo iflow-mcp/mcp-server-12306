@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "mcp-12306"
+name = "iflow-mcp_mcp-server-12306"
 version = "0.1.0"
 description = "MCP服务器用于12306车票查询"
 authors = [
@@ -63,6 +63,7 @@ url = "https://mirrors.aliyun.com/pypi/simple/"
 
 [project.scripts]
 mcp-12306 = "mcp_12306.server:main"
+mcp-12306-stdio = "mcp_12306.stdio_server:main"
 
 [tool.black]
 line-length = 88
